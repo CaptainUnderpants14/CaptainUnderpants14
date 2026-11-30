@@ -10,7 +10,7 @@ I'm passionate about building intelligent, scalable, and user-focused applicatio
 
 🎓 Building scalable full-stack web applications<br>
 ✍️ Currently building an easy to use tailwind-like-code assets library for frontend frameworks<br>
-🤷‍♂️ Exploring AI and ML<br>
+🤷‍♂️ Blendering 3D stuff and exploring game development with Unity 6<br>
 
 # 🌐 Contributions:
 
